@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bayon-on, Myroe | GitHub Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #94a3b8;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #0ea5e9;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    border-bottom: 2px solid #38bdf8;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* PROJECT GRID */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* CARD DESIGN */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #38bdf8;
+    font-weight: 500;
+}
+
+.card a:hover {
+    color: #0ea5e9;
+}
+
+/* BUTTON STYLE */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: #1e293b;
+    margin-top: 40px;
+    color: #94a3b8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bayon-on, Myroe</h1>
+    <p>BSIT 3rd Year Student</p>
+</header>
+
+<section id="objective">
+    <h2>Career Objective</h2>
+    <p>
+        I am a passionate developer focused on building clean and user-friendly applications.
+        I enjoy solving problems and learning new technologies.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Networking</h3>
+        </div>
+        <div class="card">
+            <h3>HTML</h3>
+        </div>
+        <div class="card">
+            <h3>CSS</h3>
+        </div>
+        <div class="card">
+            <h3>JavaScript</h3>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Project / Experience</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>MCC Oras Web-Based System</h3>
+            <p>A web-based system developed for managing schedules and records efficiently.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Information</h2>
+    <p>Email: myroe26@email.com</p>
+    <p>Phone: 09317202855</p>
+    <p>GitHub: github.com/myroe26-commits</p>
+</section>
+
+<footer>
+    © 2026 myroe26-commits | Built with HTML & CSS
+</footer>
+
+</body>
+</html>
